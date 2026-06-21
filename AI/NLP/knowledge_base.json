@@ -1,0 +1,179 @@
+{
+  "diseases": [
+    {
+      "name": "Tomate - Mildiou (Late Blight)",
+      "label": "Tomato___Late_blight",
+      "severity": "Élevée",
+      "description": "Le mildiou de la tomate est une maladie cryptogamique causée par Phytophthora infestans. Elle se propage très rapidement par temps humide et frais et peut détruire une culture entière en quelques jours.",
+      "symptoms": "Taches brunes huileuses sur les feuilles, duvet blanc au revers des feuilles, brunissement des tiges, pourriture des fruits.",
+      "causes": "Champignon Phytophthora infestans favorisé par l'humidité élevée et les températures entre 10 et 25°C.",
+      "affected_plants": "Tomate, Pomme de terre",
+      "chemical_treatment": "Fongicides à base de cuivre, mancozèbe ou chlorothalonil appliqués de façon préventive.",
+      "biological_treatment": "Pulvérisation de bouillie bordelaise, purin de prêle, Bacillus subtilis.",
+      "prevention": "Rotation des cultures, espacement des plants, arrosage au pied, élimination des feuilles infectées, variétés résistantes.",
+      "symptom_keywords": ["taches brunes", "duvet blanc", "feuilles", "humidité", "pourriture", "tiges", "huileuses"]
+    },
+    {
+      "name": "Tomate - Alternariose (Early Blight)",
+      "label": "Tomato___Early_blight",
+      "severity": "Modérée",
+      "description": "L'alternariose est causée par le champignon Alternaria solani. Elle apparaît souvent sur les feuilles les plus âgées.",
+      "symptoms": "Taches brunes concentriques en forme de cible, jaunissement des feuilles basses, défoliation progressive.",
+      "causes": "Champignon Alternaria solani, favorisé par la chaleur et l'humidité, stress hydrique.",
+      "affected_plants": "Tomate, Pomme de terre",
+      "chemical_treatment": "Fongicides à base de mancozèbe, azoxystrobine ou chlorothalonil.",
+      "biological_treatment": "Bacillus subtilis, extrait de compost, bicarbonate de potassium.",
+      "prevention": "Paillage, rotation des cultures, fertilisation équilibrée, éviter de mouiller le feuillage.",
+      "symptom_keywords": ["taches concentriques", "cible", "jaunissement", "feuilles basses", "défoliation", "anneaux"]
+    },
+    {
+      "name": "Tomate - Septoriose (Septoria Leaf Spot)",
+      "label": "Tomato___Septoria_leaf_spot",
+      "severity": "Modérée",
+      "description": "La septoriose est une maladie fongique provoquée par Septoria lycopersici touchant principalement le feuillage.",
+      "symptoms": "Nombreuses petites taches circulaires à centre gris et bordure foncée, jaunissement puis chute des feuilles.",
+      "causes": "Champignon Septoria lycopersici, humidité, projections d'eau, débris végétaux contaminés.",
+      "affected_plants": "Tomate",
+      "chemical_treatment": "Fongicides cupriques ou à base de chlorothalonil.",
+      "biological_treatment": "Bouillie bordelaise, Bacillus subtilis, suppression des feuilles atteintes.",
+      "prevention": "Arrosage au pied, bonne aération, rotation, nettoyage des débris en fin de saison.",
+      "symptom_keywords": ["petites taches", "circulaires", "centre gris", "jaunissement", "chute des feuilles", "points"]
+    },
+    {
+      "name": "Tomate - Oïdium (Powdery Mildew)",
+      "label": "Tomato___Powdery_mildew",
+      "severity": "Modérée",
+      "description": "L'oïdium est un champignon qui forme un feutrage blanc poudreux sur les feuilles.",
+      "symptoms": "Feutrage blanc poudreux sur le dessus des feuilles, jaunissement, dessèchement des feuilles.",
+      "causes": "Champignons de la famille des Erysiphaceae, temps sec et chaud avec humidité nocturne.",
+      "affected_plants": "Tomate, Courgette, Concombre, Vigne",
+      "chemical_treatment": "Fongicides à base de soufre ou de myclobutanil.",
+      "biological_treatment": "Soufre mouillable, bicarbonate de soude, lait dilué, lactosérum.",
+      "prevention": "Aération, éviter les excès d'azote, variétés résistantes.",
+      "symptom_keywords": ["poudre blanche", "feutrage", "poudreux", "blanc", "dessèchement", "farine"]
+    },
+    {
+      "name": "Tomate - Virus de l'enroulement jaune (TYLCV)",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "severity": "Élevée",
+      "description": "Le TYLCV est un virus transmis par l'aleurode (mouche blanche) qui provoque de graves pertes de rendement.",
+      "symptoms": "Enroulement et jaunissement des feuilles, nanisme de la plante, chute des fleurs, fruits rares.",
+      "causes": "Virus transmis par la mouche blanche Bemisia tabaci.",
+      "affected_plants": "Tomate",
+      "chemical_treatment": "Lutte contre les aleurodes par insecticides systémiques (imidaclopride).",
+      "biological_treatment": "Pièges chromatiques jaunes, auxiliaires (Encarsia formosa), savon noir.",
+      "prevention": "Filets anti-insectes, élimination des plants infectés, variétés tolérantes.",
+      "symptom_keywords": ["enroulement", "jaunissement", "nanisme", "mouche blanche", "feuilles recroquevillées", "rabougri"]
+    },
+    {
+      "name": "Tomate - Plante saine",
+      "label": "Tomato___healthy",
+      "severity": "Aucune",
+      "description": "La plante est saine, aucun signe de maladie détecté. Continuez les bonnes pratiques culturales.",
+      "symptoms": "Feuillage vert et vigoureux, absence de taches, croissance normale.",
+      "causes": "Aucune.",
+      "affected_plants": "Tomate",
+      "chemical_treatment": "Aucun traitement nécessaire.",
+      "biological_treatment": "Aucun traitement nécessaire.",
+      "prevention": "Continuer l'arrosage régulier, la fertilisation équilibrée et la surveillance.",
+      "symptom_keywords": ["sain", "vert", "vigoureux", "normal", "aucun symptôme"]
+    },
+    {
+      "name": "Pomme de terre - Mildiou (Late Blight)",
+      "label": "Potato___Late_blight",
+      "severity": "Élevée",
+      "description": "Mildiou de la pomme de terre causé par Phytophthora infestans, responsable historique de famines.",
+      "symptoms": "Taches brun-noir sur les feuilles, duvet blanchâtre, pourriture des tubercules.",
+      "causes": "Phytophthora infestans, humidité, températures fraîches.",
+      "affected_plants": "Pomme de terre, Tomate",
+      "chemical_treatment": "Fongicides cupriques, mancozèbe, cymoxanil.",
+      "biological_treatment": "Bouillie bordelaise, purin de prêle.",
+      "prevention": "Buttage, rotation, plants certifiés, élimination des repousses.",
+      "symptom_keywords": ["taches noires", "duvet", "pourriture", "tubercules", "feuilles brunes"]
+    },
+    {
+      "name": "Pomme de terre - Alternariose (Early Blight)",
+      "label": "Potato___Early_blight",
+      "severity": "Modérée",
+      "description": "Alternariose de la pomme de terre provoquée par Alternaria solani.",
+      "symptoms": "Taches brunes concentriques sur les feuilles âgées, jaunissement.",
+      "causes": "Alternaria solani, chaleur, stress hydrique.",
+      "affected_plants": "Pomme de terre, Tomate",
+      "chemical_treatment": "Mancozèbe, azoxystrobine.",
+      "biological_treatment": "Bacillus subtilis, extrait de compost.",
+      "prevention": "Fertilisation équilibrée, irrigation maîtrisée, rotation.",
+      "symptom_keywords": ["taches concentriques", "cible", "jaunissement", "feuilles âgées"]
+    },
+    {
+      "name": "Pomme de terre - Plante saine",
+      "label": "Potato___healthy",
+      "severity": "Aucune",
+      "description": "Plante de pomme de terre saine sans signe de maladie.",
+      "symptoms": "Feuillage vert, croissance vigoureuse.",
+      "causes": "Aucune.",
+      "affected_plants": "Pomme de terre",
+      "chemical_treatment": "Aucun traitement nécessaire.",
+      "biological_treatment": "Aucun traitement nécessaire.",
+      "prevention": "Maintenir de bonnes pratiques culturales.",
+      "symptom_keywords": ["sain", "vert", "vigoureux", "normal"]
+    },
+    {
+      "name": "Poivron - Tache bactérienne (Bacterial Spot)",
+      "label": "Pepper__bell___Bacterial_spot",
+      "severity": "Modérée",
+      "description": "Maladie bactérienne du poivron causée par Xanthomonas campestris.",
+      "symptoms": "Petites taches brunes humides sur feuilles et fruits, défoliation.",
+      "causes": "Bactérie Xanthomonas, humidité, semences contaminées.",
+      "affected_plants": "Poivron, Piment, Tomate",
+      "chemical_treatment": "Produits cupriques.",
+      "biological_treatment": "Cuivre bio, rotation, semences saines.",
+      "prevention": "Semences certifiées, éviter le travail sur feuillage mouillé, rotation.",
+      "symptom_keywords": ["taches humides", "brunes", "fruits", "défoliation", "bactérie"]
+    },
+    {
+      "name": "Poivron - Plante saine",
+      "label": "Pepper__bell___healthy",
+      "severity": "Aucune",
+      "description": "Plant de poivron sain.",
+      "symptoms": "Feuillage vert sain.",
+      "causes": "Aucune.",
+      "affected_plants": "Poivron",
+      "chemical_treatment": "Aucun traitement nécessaire.",
+      "biological_treatment": "Aucun traitement nécessaire.",
+      "prevention": "Bonnes pratiques culturales.",
+      "symptom_keywords": ["sain", "vert", "normal"]
+    }
+  ],
+  "faq": [
+    {
+      "intent": "utilisation_diagnostic",
+      "patterns": ["comment faire un diagnostic", "comment analyser une image", "comment détecter une maladie", "comment utiliser le diagnostic"],
+      "answer": "Rendez-vous dans le Dashboard, onglet 'Détection par image'. Téléversez une photo nette d'une feuille malade. L'IA (réseau de neurones CNN) analysera l'image et affichera la maladie détectée, le score de confiance, la gravité et les traitements recommandés."
+    },
+    {
+      "intent": "utilisation_symptomes",
+      "patterns": ["diagnostic par symptômes", "comment décrire les symptômes", "saisir des symptômes"],
+      "answer": "Dans le Dashboard, onglet 'Diagnostic par symptômes', décrivez les symptômes en texte libre (par ex. 'taches brunes et duvet blanc sous les feuilles') ou sélectionnez-les dans la liste. Le modèle de Machine Learning combiné au NLP spaCy prédira la maladie la plus probable."
+    },
+    {
+      "intent": "rapport_pdf",
+      "patterns": ["générer un rapport", "exporter pdf", "télécharger le rapport", "rapport pdf"],
+      "answer": "Après un diagnostic, ou depuis l'Historique, cliquez sur 'Exporter PDF'. Un rapport complet sera généré avec vos informations, l'image analysée, la maladie, le score de confiance, la gravité, les traitements et la date."
+    },
+    {
+      "intent": "carte_maladies",
+      "patterns": ["carte des maladies", "où voir la carte", "carte interactive", "régions touchées"],
+      "answer": "Le module 'Centre des maladies' contient une carte interactive (Leaflet) affichant les maladies recensées, leur fréquence et les régions concernées. Vous pouvez zoomer et filtrer par maladie."
+    },
+    {
+      "intent": "salutation",
+      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir"],
+      "answer": "Bonjour ! Je suis l'assistant IA de PlantCare. Je peux vous aider à diagnostiquer les maladies des plantes, expliquer un traitement ou vous guider dans l'application. Que souhaitez-vous savoir ?"
+    },
+    {
+      "intent": "remerciement",
+      "patterns": ["merci", "super", "génial", "parfait"],
+      "answer": "Avec plaisir ! N'hésitez pas si vous avez d'autres questions sur vos plantes."
+    }
+  ]
+}

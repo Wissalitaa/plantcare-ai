@@ -1,0 +1,34 @@
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# --- Validation / settings ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# --- Database / ORM / migrations ---
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# --- Auth / security ---
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# --- Deep Learning (CNN) ---
+tensorflow==2.18.0
+
+# --- Machine Learning ---
+scikit-learn==1.6.0
+joblib==1.4.2
+numpy==2.0.2
+pillow==11.0.0
+
+# --- NLP ---
+spacy==3.8.3
+
+# --- PDF generation ---
+reportlab==4.2.5

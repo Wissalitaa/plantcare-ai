@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-leaf-50 text-leaf-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-leaf-600 px-4 py-2 font-semibold text-white transition hover:bg-leaf-700 disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-leaf-600 px-4 py-2 font-semibold text-leaf-700 transition hover:bg-leaf-100;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-6 shadow-sm ring-1 ring-leaf-100;
+  }
+  .input {
+    @apply w-full rounded-lg border border-leaf-200 px-3 py-2 outline-none focus:border-leaf-500 focus:ring-2 focus:ring-leaf-200;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium text-leaf-800;
+  }
+}
+
+/* Leaflet marker icons fix when bundled */
+.leaflet-container {
+  font-family: inherit;
+}

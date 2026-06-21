@@ -1,0 +1,61 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: plantcare-db
+    environment:
+      POSTGRES_USER: plantcare
+      POSTGRES_PASSWORD: plantcare
+      POSTGRES_DB: plantcare
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U plantcare"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: Backend/Dockerfile
+    container_name: plantcare-backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_USER: plantcare
+      POSTGRES_PASSWORD: plantcare
+      POSTGRES_DB: plantcare
+      SECRET_KEY: change_me_super_secret_key_for_jwt_local_only
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist trained models + uploads between runs
+      - ./AI/CNN/models:/app/AI/CNN/models
+      - ./AI/ML/models:/app/AI/ML/models
+      - backend_uploads:/app/Backend/uploads
+    command: >
+      sh -c "
+      alembic upgrade head &&
+      python -m app.seed &&
+      ( [ -f /app/AI/CNN/models/plant_cnn.h5 ] || python /app/AI/CNN/train_cnn.py --bootstrap --epochs 8 ) &&
+      ( [ -f /app/AI/ML/models/symptom_model.joblib ] || python /app/AI/ML/train_symptom_model.py ) &&
+      uvicorn app.main:app --host 0.0.0.0 --port 8000
+      "
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Frontend/Dockerfile
+    container_name: plantcare-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+
+volumes:
+  pgdata:
+  backend_uploads:
